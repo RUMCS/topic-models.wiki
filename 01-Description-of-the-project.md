@@ -1,4 +1,4 @@
-We will perform analysis in the following freely available datasets from the
+We will perform topic analysis in the following freely available datasets from the
 Questions and Answers (Q&A) forums of stackoverflow.com: android, dba and salesforce.
 StackOverflow consists of the StackExchange network of Q&A sites, which are forums for
 professional and enthusiast programmers that can post questions and answers on a forum
