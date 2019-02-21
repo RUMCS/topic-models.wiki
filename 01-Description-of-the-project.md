@@ -7,4 +7,5 @@ LDA in the dba dataset only, for the sake of brevity. Second, we will assume the
 of finding a formula to quickly select the number of topics K for implementing LDA. The
 programming was done using the LDA implementation in the R language package, with
 the exception of one script programmed in Perl.
-5.1 Processing
+
+Please note that this is a research over real-world data.
