@@ -7,7 +7,7 @@ the number of topics (K), which the LDA model requires to be implemented.
 To answer the research question “How can we quickly select the number of topics K
 so that the top X topics include a certain fraction F of the N documents under study?”,
 we created a simple, closed-form Power Law expression (5.11), estimating K with X, F,
-and N as input. Although Power Law occurs frequently in SE [55], to the best of our
+and N as input. Although Power Law occurs frequently in SE, to the best of our
 knowledge, this is the first appearance of the power law in LDA parameter calibration.
 Moreover, we established that LDA models and (5.11) become unstable if K > 0.75N.
 Practitioners can accelerate LDA analysis by using (5.11) with (5.13) to suggest
@@ -24,3 +24,4 @@ formula for K.
 
 ![image](https://user-images.githubusercontent.com/12820300/53186403-ed2a0580-35ce-11e9-873f-1312a3bd4e72.png)
 
+![image](https://user-images.githubusercontent.com/12820300/53186971-0f705300-35d0-11e9-89de-20a937695e97.png)
