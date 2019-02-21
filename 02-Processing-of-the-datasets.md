@@ -9,7 +9,7 @@ org/download/stackexchange
 2. Data Conversion. The file from the repository was in Extensible Markup Language
 (XML) format and for performing the LDA inference we needed the data in Comma
 Separated Value file (CSV) format; therefore, a Perl script for doing the conversion
-was created: “xml2csv.pl” (see Appendix B.1). This script keeps the text for all the
+was created. This script keeps the text for all the
 questions but eliminates those answers that have less than three votes and were not
 officially accepted as an answer (by the person who asked the question).
 
@@ -26,6 +26,6 @@ I.e., we eliminate the terms with low “importance”.
 
 4. LDA inference. Here is where the LDA is applied to the data. This processing is
 particular to what our objective is. In our case, we have two types of processing, the
-first one is to illustrate the usage of LDA by generating a matrix of topic-keywords
-(similar to Figure 3.2), and the second one is to generate term frequencies to perform
+first one is to illustrate the usage of LDA by generating a matrix of topic-keywords,
+ and the second one is to generate term frequencies to perform
 analysis and deduce the formula for calibrating the model.
