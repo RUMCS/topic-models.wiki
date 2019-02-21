@@ -15,7 +15,7 @@ the number of topics required to answer a particular question (e.g., to identify
 computationally-prohibitive current practice of iterating over all values of K to identify
 the optimal value. Formula (5.11) is also of interest to theoreticians as it suggests that different SE-related text corpuses (in our case a technical Q&A forum and an issue-tracking
 system) might have similar underlying properties.
-The formula is validated on three datasets and, as discussed in Section 5.5, cannot be
+The formula is validated on three datasets and, cannot be
 generalized to other datasets. However the results do hint the existence of underlying
 structural similarities in the datasets.
 In the future, we plan to analyze additional SE-related text corpuses and extend our
