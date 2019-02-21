@@ -9,4 +9,4 @@ of finding a formula to quickly select the number of topics K for implementing L
 programming was done using the LDA implementation in the R language package, with
 the exception of one script programmed in Perl.
 
-Please note that this an original research over real-world data.
+**Please note that this an original research over real-world data.**
