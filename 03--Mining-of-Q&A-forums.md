@@ -1,12 +1,12 @@
 The volume of Q&A in stackexchange.com forums varies from forum to forum. In the case
-of database-administrators-site (extracted from https://dba.stackexchange.com) [76],
+of database-administrators-site (extracted from https://dba.stackexchange.com),
 there were approximately 50,000 entries at the time we downloaded the data. The file
 that we extracted included several periods by year and month. This repository contains
 unstructured data for both questions and answers. One of the managers in charge of the
 product might be wondering what the users are talking about it. Then, LDA can be
 applied and its output provide the necessary analytics to help responding this question.
-All LDA-related computations are performed using R-package ‘topicmodels’ [R1] (which
-in turn uses the C code implementation of LDA by Blei et al. [R2]).
+All LDA-related computations are performed using R-package ‘topicmodels’ (which
+in turn uses the C code implementation of LDA by Blei et al.).
 For performing the analysis to illustrate the usage of LDA, we follow the processing
 of the dataset as depicted in Figure 5.1. In this case the “LDA Inference” step was
 accomplished by the developed program “analysis db2 idf.R” which
