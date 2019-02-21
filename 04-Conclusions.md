@@ -21,3 +21,6 @@ structural similarities in the datasets.
 In the future, we plan to analyze additional SE-related text corpuses and extend our
 work to non-SE-related text corpuses. Also, we would like to find ways for improving the
 formula for K.
+
+![image](https://user-images.githubusercontent.com/12820300/53186403-ed2a0580-35ce-11e9-873f-1312a3bd4e72.png)
+
