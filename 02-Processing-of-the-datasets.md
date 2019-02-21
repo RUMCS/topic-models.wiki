@@ -3,8 +3,7 @@ All our datasets will undergo a common processing comprised by the following ste
 ![image](https://user-images.githubusercontent.com/12820300/47690022-c6306980-dbc2-11e8-8f76-abf6c121acb5.png)
 
 1. Data Extraction. The text corpus used was the dba forum of StackExchange (https:
-//dba.stackexchange.com). The dataset was extracted from https://archive.
-org/download/stackexchange
+//dba.stackexchange.com). The dataset was extracted from [https://archive. org/download/stackexchange](https://archive. org/download/stackexchange)
 
 2. Data Conversion. The file from the repository was in Extensible Markup Language
 (XML) format and for performing the LDA inference we needed the data in Comma
